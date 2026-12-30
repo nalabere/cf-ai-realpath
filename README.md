@@ -50,28 +50,6 @@ Too many young people default to chasing influencer fame or fall into careers th
 - Wrangler CLI: `npm install -g wrangler`
 - Cloudflare account
 
-### Setup
-```bash
-# Clone the repo
-git clone https://github.com/coco-createscodes/cf-ai-realpath.git
-cd cf-ai-realpath
-
-# Install dependencies
-npm install
-
-# Login to Cloudflare
-wrangler login
-
-# Run locally (AI calls hit remote Cloudflare services)
-wrangler dev
-```
-
-Visit `http://localhost:8787` in your browser.
-
-### Deploy
-```bash
-wrangler deploy
-```
 
 ---
 
@@ -92,10 +70,6 @@ wrangler deploy
 - Support for multiple languages including Nigerian Pidgin
 - Integration with job boards and scholarship databases
 
----
-
-## AI Assistance
-This project was built with AI assistance. See [PROMPTS.md](./PROMPTS.md) for full details of prompts used.
 
 ---
 
